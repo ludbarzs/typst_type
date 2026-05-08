@@ -1,6 +1,6 @@
-= Typst type
+# typsttype
 
-\*Learn Typst by doing — fast, structured, interactive.\*\*
+**Learn Typst by doing — fast, structured, interactive.**
 
 Typst is a modern alternative to LaTeX. `typsttype` is the fastest way to get fluent in it.
 Inspired by [Monkeytype](https://monkeytype.com/), it teaches you Typst syntax through hands-on,
@@ -25,5 +25,3 @@ Progress is saved to your account so you pick up where you left off.
 - **Monkeytype-style input** — focused, distraction-free, keyboard-driven
 - **Account & progress tracking** — know exactly where you are in the curriculum
 - **Hints** — available if you're stuck, but they cost you
-
----

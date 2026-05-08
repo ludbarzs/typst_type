@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@keyframes blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes caret-move {
+  from {
+    transform: translateX(-4px);
+    opacity: 0.4;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.caret-blink {
+  animation: blink 1s step-start infinite;
+}
+
+.caret-move {
+  animation: caret-move 80ms ease-out forwards;
+}
