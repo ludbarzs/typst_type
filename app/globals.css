@@ -12,12 +12,9 @@
 
 @keyframes caret-move {
   from {
-    transform: translateX(-4px);
-    opacity: 0.4;
   }
   to {
     transform: translateX(0);
-    opacity: 1;
   }
 }
 
